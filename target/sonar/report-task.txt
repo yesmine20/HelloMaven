@@ -1,0 +1,6 @@
+projectKey=tn.enis:Calcul
+serverUrl=http://localhost:9000
+serverVersion=10.5.1.90531
+dashboardUrl=http://localhost:9000/dashboard?id=tn.enis%3ACalcul
+ceTaskId=b4b7917e-022a-413a-8f15-7bed21db5755
+ceTaskUrl=http://localhost:9000/api/ce/task?id=b4b7917e-022a-413a-8f15-7bed21db5755
